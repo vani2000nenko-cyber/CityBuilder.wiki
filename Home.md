@@ -1,0 +1,3 @@
+Welcome to the CityBuilder wiki!
+It's vibe-coded — unfortunately, I don't know any programming languages yet, though I'm trying to learn.
+This mod helps you build cities in Minecraft. If you move a world created with this mod to a vanilla version of the game, nothing will break, as it only uses standard vanilla blocks. In the future, there are plans to expand the list of supported versions and add NeoForge support.
